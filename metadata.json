@@ -1,0 +1,8 @@
+{
+  "name": "AI Interview Pro",
+  "description": "An end-to-end AI-powered recruitment platform. Admins upload resumes, and candidates undergo automated voice and video interviews powered by Gemini 2.5 Flash, followed by a secure KYC document collection process.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
